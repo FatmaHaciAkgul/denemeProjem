@@ -11,7 +11,7 @@ let marka = "Renault";
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     
-    <Car brand = {marka} d1={x} d2={y}/>
+    <Car brand="Ford" model="Mustang" color="red" year={1969} />
     <App />
   </StrictMode>,
 )

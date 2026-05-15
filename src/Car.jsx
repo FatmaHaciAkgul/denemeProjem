@@ -1,6 +1,7 @@
 function Car(props) {
+  const {brand, model} = props;
   return (
-    <h2>I am a {props.brand}!</h2>
+    <h2>I love my {brand} {model}!</h2>
   );
 }
 
